@@ -1,7 +1,9 @@
 # Tavrn-App
 
 Tavrn is a self-hosted, decentralized, open-source chat platform. This repository will hold its apps for desktop, web
-and mobile. They are variants of one base app, built with [Avalonia UI](https://avaloniaui.net).
+and mobile. They are variants of one base app, built with [Avalonia UI](https://avaloniaui.net). The installed apps hold
+a person's accounts on several Tavrn Nodes and show the Servers of all of them in one list. The Web-App covers the Node
+that delivers it.
 
 **Status:** not started. The [Node](https://github.com/ArvurRobin/Tavrn-Node) and the
 [Network Coordinator](https://github.com/ArvurRobin/Tavrn-Network-Coordinator) are built first, so there is nothing to
